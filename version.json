@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "v1.0.23",
-  "releaseNotes": "• Anti-Clip DSP Voice Audio Fix: Strictly bounds TTS pitch [0.88–1.12] and speech rate [0.90–1.10], applies transient audio focus ducking with 0.88x digital headroom, and sequences payment chime before voice output to eliminate speaker crackling and distortion\n• Upgraded Control Center UI: Redesigned Settings Hub with gradient daemon telemetry card, featured Voices & Sound Playground card, and refined system module cards\n• Voices & Sound Studio Playground: Live 9-bar dynamic equalizer, clean anti-clip Pitch & Speed trim sliders (-6% to +6%), quick provider/amount presets, Chime + Voice sequence tester, and real-time DSP telemetry",
-  "downloadUrl": "https://github.com/naaafizz/Wisfy-sms-releases/raw/main/releases/Wis-sms-v1.0.23.apk",
+  "versionCode": 24,
+  "versionName": "v1.0.24",
+  "releaseNotes": "• Ultra-Low Latency Webhook Engine: Upgraded WebhookDispatcher with a shared warm OkHttp ConnectionPool, HTTP/2 multiplexing, IPv4-first 5-min TTL DNS cache, and background endpoint pre-warming to eliminate multi-second DNS/TLS stalls\n• Strict Allowed-Sender SMS Feed Gate: Non-whitelisted promo SMS (such as cirKleOffer, AjkerOffer, Cirkle_016) are now filtered out BEFORE touching SMS Feed or deduplication storage, and stale unlogged non-allowed entries are auto-pruned\n• Real-Time Per-Endpoint Latency Telemetry: Replaced static endpoint latency placeholder with real rolling delivery/ping latency metrics on Dashboard",
+  "downloadUrl": "https://github.com/naaafizz/Wisfy-sms-releases/raw/main/releases/Wis-sms-v1.0.24.apk",
   "isMandatory": false
 }
