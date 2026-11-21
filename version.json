@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "v1.0.24",
-  "releaseNotes": "• Ultra-Low Latency Webhook Engine: Upgraded WebhookDispatcher with a shared warm OkHttp ConnectionPool, HTTP/2 multiplexing, IPv4-first 5-min TTL DNS cache, and background endpoint pre-warming to eliminate multi-second DNS/TLS stalls\n• Strict Allowed-Sender SMS Feed Gate: Non-whitelisted promo SMS (such as cirKleOffer, AjkerOffer, Cirkle_016) are now filtered out BEFORE touching SMS Feed or deduplication storage, and stale unlogged non-allowed entries are auto-pruned\n• Real-Time Per-Endpoint Latency Telemetry: Replaced static endpoint latency placeholder with real rolling delivery/ping latency metrics on Dashboard",
-  "downloadUrl": "https://github.com/naaafizz/Wisfy-sms-releases/raw/main/releases/Wis-sms-v1.0.24.apk",
+  "versionCode": 27,
+  "versionName": "v1.0.27",
+  "releaseNotes": "• Accessibility Always-On Guard (RAM Cache Clean & Clear-All Immune): Enable Wisfy in Android Accessibility Settings to lock the service at system_server priority 24/7 — even if you delete RAM cache, run phone cleaners, or tap Clear All, the app stays active\n• High-Volume SMS Burst & Long-Running Stability Fix: Decoupled BroadcastReceiver SMS ingestion (<200ms) from network webhook dispatch with a bounded Semaphore(4) & partial WakeLock so heavy SMS bursts never trigger Android's 10-second BroadcastQueue ANR process kill\n• Automatic SMS Inbox ContentObserver Fallback: Continuously monitors content://sms/inbox so any message arriving during a RAM cache wipe or burst is automatically recovered and forwarded\n• Android 14–16 ForegroundService Timeout Survival: Added graceful dataSync timeout cycling and bounded offline retry batching so the gateway never stops after hundreds of messages",
+  "downloadUrl": "https://github.com/naaafizz/Wisfy-sms-releases/raw/main/releases/Wis-sms-v1.0.27.apk",
   "isMandatory": false
 }
