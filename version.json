@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "v1.0.27",
-  "releaseNotes": "• Accessibility Always-On Guard (RAM Cache Clean & Clear-All Immune): Enable Wisfy in Android Accessibility Settings to lock the service at system_server priority 24/7 — even if you delete RAM cache, run phone cleaners, or tap Clear All, the app stays active\n• High-Volume SMS Burst & Long-Running Stability Fix: Decoupled BroadcastReceiver SMS ingestion (<200ms) from network webhook dispatch with a bounded Semaphore(4) & partial WakeLock so heavy SMS bursts never trigger Android's 10-second BroadcastQueue ANR process kill\n• Automatic SMS Inbox ContentObserver Fallback: Continuously monitors content://sms/inbox so any message arriving during a RAM cache wipe or burst is automatically recovered and forwarded\n• Android 14–16 ForegroundService Timeout Survival: Added graceful dataSync timeout cycling and bounded offline retry batching so the gateway never stops after hundreds of messages",
-  "downloadUrl": "https://github.com/naaafizz/Wisfy-sms-releases/raw/main/releases/Wis-sms-v1.0.27.apk",
+  "versionCode": 28,
+  "versionName": "v1.0.28",
+  "releaseNotes": "• Built-in 2-Step Android 13–16 Restricted Settings Unlock Guide: Fixes 'Restricted setting — Currently unavailable' on sideloaded APKs with 1-tap 'Step 1: Open App Info' (to tap ⋮ -> Allow restricted settings) and 'Step 2: Open Accessibility' buttons\n• Accessibility Always-On Guard (RAM Cache Clean & Clear-All Immune): Keeps Wisfy active 24/7 at system_server priority even after RAM cache deletion or Clear All\n• High-Volume SMS Burst & Inbox Fallback Recovery: Non-blocking BroadcastReceiver (<200ms), Semaphore(4) concurrency control, and automatic content://sms/inbox fallback observer",
+  "downloadUrl": "https://github.com/naaafizz/Wisfy-sms-releases/raw/main/releases/Wis-sms-v1.0.28.apk",
   "isMandatory": false
 }
