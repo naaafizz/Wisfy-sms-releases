@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "v1.0.28",
-  "releaseNotes": "• Built-in 2-Step Android 13–16 Restricted Settings Unlock Guide: Fixes 'Restricted setting — Currently unavailable' on sideloaded APKs with 1-tap 'Step 1: Open App Info' (to tap ⋮ -> Allow restricted settings) and 'Step 2: Open Accessibility' buttons\n• Accessibility Always-On Guard (RAM Cache Clean & Clear-All Immune): Keeps Wisfy active 24/7 at system_server priority even after RAM cache deletion or Clear All\n• High-Volume SMS Burst & Inbox Fallback Recovery: Non-blocking BroadcastReceiver (<200ms), Semaphore(4) concurrency control, and automatic content://sms/inbox fallback observer",
-  "downloadUrl": "https://github.com/naaafizz/Wisfy-sms-releases/raw/main/releases/Wis-sms-v1.0.28.apk",
+  "versionCode": 29,
+  "versionName": "v1.0.29",
+  "releaseNotes": "• Notification Access RAM-Clear Shield (WisfyNotificationListenerService): System-bound NotificationListener that auto-rebinds within 1–2 seconds even after Xiaomi/Redmi RAM Clear SIGKILL and catches SMS notifications instantly\n• Proactive 25-Second Rolling OS Kernel Heartbeat Alarm: Armed WHILE the app is alive (before any SIGKILL RAM Clean) with Exact Alarm support so Android automatically resurrects the foreground service & notification even when onDestroy() never runs\n• Android 14–16 FOREGROUND_SERVICE_TYPE_SPECIAL_USE Upgrade: Eliminates the 6-hour dataSync timeout and elevates daemon priority, plus notification deleteIntent auto-respawn\n• 4-Step RAM-Clear 24/7 Shield Setup Guide: Interactive checklist for Restricted Settings unlock, Notification Access Shield, Accessibility Guard, Exact Alarm, and Recents Lock",
+  "downloadUrl": "https://github.com/naaafizz/Wisfy-sms-releases/raw/main/releases/Wis-sms-v1.0.29.apk",
   "isMandatory": false
 }
