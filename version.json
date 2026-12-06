@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "v1.0.29",
-  "releaseNotes": "• Notification Access RAM-Clear Shield (WisfyNotificationListenerService): System-bound NotificationListener that auto-rebinds within 1–2 seconds even after Xiaomi/Redmi RAM Clear SIGKILL and catches SMS notifications instantly\n• Proactive 25-Second Rolling OS Kernel Heartbeat Alarm: Armed WHILE the app is alive (before any SIGKILL RAM Clean) with Exact Alarm support so Android automatically resurrects the foreground service & notification even when onDestroy() never runs\n• Android 14–16 FOREGROUND_SERVICE_TYPE_SPECIAL_USE Upgrade: Eliminates the 6-hour dataSync timeout and elevates daemon priority, plus notification deleteIntent auto-respawn\n• 4-Step RAM-Clear 24/7 Shield Setup Guide: Interactive checklist for Restricted Settings unlock, Notification Access Shield, Accessibility Guard, Exact Alarm, and Recents Lock",
-  "downloadUrl": "https://github.com/naaafizz/Wisfy-sms-releases/raw/main/releases/Wis-sms-v1.0.29.apk",
+  "versionCode": 30,
+  "versionName": "v1.0.30",
+  "releaseNotes": "• Strict Incoming-Only MFS Filter (bKash, Nagad, Rocket, Upay & Banks): Automatically ignores ALL outgoing transactions — Send Money (English & বাংলা সেন্ড মানি), Cash Out (ক্যাশ আউট), Outgoing Payments (Payment to merchant/number), Mobile Recharge, Bill Pay, Wallet-to-Bank transfers, and Bank Debits — without saving them to the SMS Feed or forwarding to webhooks\n• Preserves All Incoming Credits: Cash In (ক্যাশ ইন), Add Money (Card/Bank to MFS), Received Money, and Received Merchant Payments continue forwarding instantly\n• Automatic Feed Cleanup: Automatically removes previously stored outgoing Send Money and Cash Out entries from the SMS Feed on startup",
+  "downloadUrl": "https://github.com/naaafizz/Wisfy-sms-releases/raw/main/releases/Wis-sms-v1.0.30.apk",
   "isMandatory": false
 }
