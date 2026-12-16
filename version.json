@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "v1.0.30",
-  "releaseNotes": "• Strict Incoming-Only MFS Filter (bKash, Nagad, Rocket, Upay & Banks): Automatically ignores ALL outgoing transactions — Send Money (English & বাংলা সেন্ড মানি), Cash Out (ক্যাশ আউট), Outgoing Payments (Payment to merchant/number), Mobile Recharge, Bill Pay, Wallet-to-Bank transfers, and Bank Debits — without saving them to the SMS Feed or forwarding to webhooks\n• Preserves All Incoming Credits: Cash In (ক্যাশ ইন), Add Money (Card/Bank to MFS), Received Money, and Received Merchant Payments continue forwarding instantly\n• Automatic Feed Cleanup: Automatically removes previously stored outgoing Send Money and Cash Out entries from the SMS Feed on startup",
-  "downloadUrl": "https://github.com/naaafizz/Wisfy-sms-releases/raw/main/releases/Wis-sms-v1.0.30.apk",
+  "versionCode": 31,
+  "versionName": "v1.0.31",
+  "releaseNotes": "• Zero Retry Storms & Zero Queue Jam: Eliminated infinite failed/pending auto-retry loops and 25s background rescan spam\n• Strict Wait-For-Internet Delivery: Validates real internet connectivity before sending; offline or mid-flight network drops stay cleanly queued and auto-send ONCE when internet returns\n• Strictly One Entry Per Message: Time-independent Layer A + permanent TrxID Layer B deduplication + single-flight dispatch lock guarantees no SMS is ever duplicated or sent twice\n• Clean SMS Feed (Sent View): Defaults to showing sent messages once only without duplicate failed/pending rows, and automatically deduplicates any previous duplicate entries on startup",
+  "downloadUrl": "https://github.com/naaafizz/Wisfy-sms-releases/raw/main/releases/Wis-sms-v1.0.31.apk",
   "isMandatory": false
 }
