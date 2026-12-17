@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "v1.0.37",
-  "releaseNotes": "• Home header Tap-for-Sent pill now reveals your total sent Taka balance directly when tapped\n• Today's Sent Taka and deduplicated sent transaction count shown cleanly alongside on the Home header",
-  "downloadUrl": "https://github.com/naaafizz/Wisfy-sms-releases/raw/main/releases/Wis-sms-v1.0.37.apk",
+  "versionCode": 38,
+  "versionName": "v1.0.38",
+  "releaseNotes": "• Redesigned mobile-responsive Local Wi-Fi Web Dashboard matching Wisfy's Deep Teal Light/Dark UI & floating pill dock\n• Added Remote Simulate SMS, Retry/Delete (with confirmation), Webhook Manager + live Test Ping, Provider Settlements, 7-day chart, Browser Soundbox Chime, CSV/JSON export & optional 4-digit LAN PIN lock\n• Premium In-App Update modal with animated emblem, resumable cached APK downloads (never restarts from 0%), minimizable progress pill & Android PackageInstaller Session API\n• Polished startup splash loading with shimmer progress bar, tabular percentage & gateway status ticker",
+  "downloadUrl": "https://github.com/naaafizz/Wisfy-sms-releases/raw/main/releases/Wis-sms-v1.0.38.apk",
   "isMandatory": false
 }
