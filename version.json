@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "v1.0.39",
-  "releaseNotes": "• Fake SMS & Scam Sender Guard: automatically flags & blocks spoofed payment SMS sent from personal 01X mobile numbers\n• Telegram Bot & Discord Webhook live payment alerts with Test Alert buttons & 1-tap Today's Closing Summary push\n• Quick TrxID Verifier & Shareable high-DPI PNG Payment Receipt Card with double-claim protection\n• On-device Daily & Monthly Closing A4 PDF reconciliation reports with provider totals & itemized ledger\n• Android Home Screen Live Earnings Widget showing today's verified Taka total, count & gateway status\n• Custom Bank & SMS Rule Builder with BD bank presets (BRAC, EBL, DBBL, MTB) & live Sample SMS Tester",
-  "downloadUrl": "https://github.com/naaafizz/Wisfy-sms-releases/raw/main/releases/Wis-sms-v1.0.39.apk",
+  "versionCode": 40,
+  "versionName": "v1.0.40",
+  "releaseNotes": "• Added centered Deep Teal QR Scanner button right in the middle of the floating pill mobile menu for 1-tap website webhook pairing\n• Fake SMS & Scam Sender Guard: automatically flags & blocks spoofed payment SMS sent from personal 01X mobile numbers\n• Telegram Bot & Discord Webhook live payment alerts with Test Alert buttons & 1-tap Today's Closing Summary push\n• Quick TrxID Verifier & Shareable high-DPI PNG Payment Receipt Card with double-claim protection\n• On-device Daily & Monthly Closing A4 PDF reconciliation reports with provider totals & itemized ledger\n• Android Home Screen Live Earnings Widget showing today's verified Taka total, count & gateway status\n• Custom Bank & SMS Rule Builder with BD bank presets (BRAC, EBL, DBBL, MTB) & live Sample SMS Tester",
+  "downloadUrl": "https://github.com/naaafizz/Wisfy-sms-releases/raw/main/releases/Wis-sms-v1.0.40.apk",
   "isMandatory": false
 }
