@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "v1.0.32",
-  "releaseNotes": "• iOS 18 / macOS Sequoia Deep Teal & Frosted Glass Redesign across Light and Dark modes\n• Floating Frosted Top Pill Header + Signature Popped-Up Sliding Deep Teal Dock with crisp single-line labels\n• Uncluttered Informative Dashboard & Order-Style SMS Feed Cards with zero awkward line breaks\n• Fluid iOS Spring Animations, tactile press physics, and purpose-matched semantic iconography throughout\n• Upgraded Payload Inspector Sheet with Copy TrxID, Share, Resend/Retry, and Delete actions",
-  "downloadUrl": "https://github.com/naaafizz/Wisfy-sms-releases/raw/main/releases/Wis-sms-v1.0.32.apk",
+  "versionCode": 37,
+  "versionName": "v1.0.37",
+  "releaseNotes": "• Home header Tap-for-Sent pill now reveals your total sent Taka balance directly when tapped\n• Today's Sent Taka and deduplicated sent transaction count shown cleanly alongside on the Home header",
+  "downloadUrl": "https://github.com/naaafizz/Wisfy-sms-releases/raw/main/releases/Wis-sms-v1.0.37.apk",
   "isMandatory": false
 }
