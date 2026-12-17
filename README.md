@@ -12,6 +12,7 @@ Public distribution and Over-The-Air (OTA) update repository for **Wisfy SMS Gat
 ```
 ├── version.json           # Remote update manifest fetched by Wisfy SMS apps
 ├── releases/              # All versioned APK releases (kept permanently)
+│   ├── Wis-sms-v1.0.39.apk
 │   ├── Wis-sms-v1.0.38.apk
 │   ├── Wis-sms-v1.0.37.apk
 │   ├── Wis-sms-v1.0.36.apk

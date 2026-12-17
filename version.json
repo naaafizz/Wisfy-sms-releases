@@ -1,7 +1,7 @@
 {
-  "versionCode": 38,
-  "versionName": "v1.0.38",
-  "releaseNotes": "• Redesigned mobile-responsive Local Wi-Fi Web Dashboard matching Wisfy's Deep Teal Light/Dark UI & floating pill dock\n• Added Remote Simulate SMS, Retry/Delete (with confirmation), Webhook Manager + live Test Ping, Provider Settlements, 7-day chart, Browser Soundbox Chime, CSV/JSON export & optional 4-digit LAN PIN lock\n• Premium In-App Update modal with animated emblem, resumable cached APK downloads (never restarts from 0%), minimizable progress pill & Android PackageInstaller Session API\n• Polished startup splash loading with shimmer progress bar, tabular percentage & gateway status ticker",
-  "downloadUrl": "https://github.com/naaafizz/Wisfy-sms-releases/raw/main/releases/Wis-sms-v1.0.38.apk",
+  "versionCode": 39,
+  "versionName": "v1.0.39",
+  "releaseNotes": "• Fake SMS & Scam Sender Guard: automatically flags & blocks spoofed payment SMS sent from personal 01X mobile numbers\n• Telegram Bot & Discord Webhook live payment alerts with Test Alert buttons & 1-tap Today's Closing Summary push\n• Quick TrxID Verifier & Shareable high-DPI PNG Payment Receipt Card with double-claim protection\n• On-device Daily & Monthly Closing A4 PDF reconciliation reports with provider totals & itemized ledger\n• Android Home Screen Live Earnings Widget showing today's verified Taka total, count & gateway status\n• Custom Bank & SMS Rule Builder with BD bank presets (BRAC, EBL, DBBL, MTB) & live Sample SMS Tester",
+  "downloadUrl": "https://github.com/naaafizz/Wisfy-sms-releases/raw/main/releases/Wis-sms-v1.0.39.apk",
   "isMandatory": false
 }
